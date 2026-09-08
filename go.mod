@@ -1,3 +1,3 @@
-module github.com/ericyarmo/Chainge-Kernel.golang
+module github.com/chaingeos/kernel-go
 
 go 1.25.6
